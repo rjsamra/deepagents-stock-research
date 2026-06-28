@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.DS_Store
+workspace/output/*
+!workspace/output/.gitkeep
+.pytest_cache/
+.streamlit/

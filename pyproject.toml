@@ -1,0 +1,29 @@
+[project]
+name = "stock-research-agent"
+version = "0.1.0"
+description = "Stock research agent using LangChain Deep Agents and OpenAI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "deepagents",
+    "langchain-openai",
+    "yfinance",
+    "ddgs",
+    "httpx",
+    "beautifulsoup4",
+    "pypdf",
+    "python-dotenv",
+    "streamlit",
+    "pandas",
+]
+
+[project.scripts]
+stock-research = "main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["stock_research*"]
